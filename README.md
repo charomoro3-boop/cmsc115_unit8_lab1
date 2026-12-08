@@ -106,7 +106,7 @@ to understand it fully.
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+- All 3 methods in BuggyProgram, and this Readme file
 
 ## Why is it useful to document your work after completing a programming task?
--
+- To know what you were thinking when writing your code to understand it later.
