@@ -1,11 +1,11 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Alexander Cole DuLaney.
 
 ## GitHub Repository URL
 Paste your GitHub repository URL here.
-
+https://github.com/charomoro3-boop/cmsc115_unit8_lab1
 ---
 
 # Commit 1: Initial Commit
@@ -14,23 +14,29 @@ Paste your GitHub repository URL here.
 -
 
 ## What was the purpose of this commit?
--
+- Fix the code from is major errors in the starter
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+- The ones for Exceeding and Meeting for testGrades,
+- 90 and 80 exactly for testEdges
 
 ## What was the issue in the code?
--
+- The strings for the first two conditionals
+were reversed.
+- The code only used > signs, couldn't account for being
+on the number at all.
 
 ## What change did you make to fix it?
--
+- Swapped the strings for the first two conditionals
+- Added an = sign to the > to account for 90 and 80.
 
 ## How did the tests help guide your fix?
--
+- It have me an idea of the actual issue, making it easier
+to realize both sets of mistakes quickly
 
 ---
 
