@@ -63,35 +63,43 @@ after testing with just that correction, saving time.
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+- testSumRangeReverseOrder was the one that failed
 
 ## What was the issue in the code?
--
+- The code was not built to work with start being more than end
+to it would output 0
 
 ## What change did you make to fix it?
--
+- I made a loop with i initialized as end, that goes until it is equal
+to start.
 
 ## How did the tests help guide your fix?
--
+- It gave me a way to figure out which potential
+solution would actually work in practice
 
 ---
 
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+- Task1, it was the most obvious on a first glance
 
 ## Which task was the most difficult? Why?
--
+- Task3, it took a few iterations to figure out how
+I could achieve the correct result
 
 ## How did Git help you track your progress through the debugging process?
--
+- It let me cross off the different fixes as I made them,
+making it easier to remember that it all worked. It also gave a safety 
+net if a change made another line of code fail
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+- It make sure you have something to come back to in event of a crash,
+issue, or even just for future reference
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+- They are very useful, though you need to read the test file itself
+to understand it fully.
 
 ---
 
