@@ -11,10 +11,12 @@ https://github.com/charomoro3-boop/cmsc115_unit8_lab1
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+- The original code with no modifications
 
 ## What was the purpose of this commit?
-- Fix the code from is major errors in the starter
+- To have an original version of the code to
+return to in case an attempted fix causes
+more issues.
 
 ---
 
@@ -43,16 +45,18 @@ to realize both sets of mistakes quickly
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+- Every single one
 
 ## What was the issue in the code?
--
+- It had the initial sum before the ints as 1
+instead of 0.
 
 ## What change did you make to fix it?
--
+- Changed the 1 to the appropriate 0
 
 ## How did the tests help guide your fix?
--
+- It helped me realize that the code needed no other changes
+after testing with just that correction, saving time.
 
 ---
 
